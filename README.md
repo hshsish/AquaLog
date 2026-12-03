@@ -39,3 +39,15 @@ AquaLog — дневник аквариума для iPhone. Проект нап
 ## Требования
 
 Проект использует SwiftUI и SwiftData. Минимальную версию iOS и другие параметры сборки смотри в Build Settings текущего `AquaLog.xcodeproj`.
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/home.png" width="220" alt="Home Screen" />
+  <img src="screenshots/water.png" width="220" alt="Water Parameters" />
+  <img src="screenshots/life.png" width="220" alt="Aquatic Life" />
+</p>
+
+<p align="center">
+  <img src="screenshots/events.png" width="220" alt="Events and Reminders" />
+  <img src="screenshots/insights.png" width="220" alt="Analytics and Insights" />
+</p>
